@@ -1,0 +1,123 @@
+# ==============================================================================
+# Miscellaneous & System Files
+# ==============================================================================
+*.log
+*.sql
+*.sqlite
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================================================================
+# Compressed Archives & Zips
+# ==============================================================================
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.gz
+*.iso
+
+# ==============================================================================
+# Dart & Flutter
+# ==============================================================================
+# Flutter build and dependency outputs
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/doc/api/
+
+# Legacy Dart files
+.packages
+
+# Symbol files
+*.symbols
+*.macho
+*.file
+
+# ==============================================================================
+# Android
+# ==============================================================================
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/app/build/
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/android/bundle/
+
+# Android Studio / Gradle generated
+.gradle/
+build/
+captures/
+*.keystore
+*.jks
+
+# ==============================================================================
+# iOS & macOS
+# ==============================================================================
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner.xcodeproj/project.xcworkspace/
+**/ios/Runner.xcworkspace/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/profile/
+**/ios/DerivedData/
+
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/.symlinks/
+
+# Xcode user preferences
+*.xcuserdata
+*.xcworkspace
+!**/Runner.xcworkspace
+
+# ==============================================================================
+# Web
+# ==============================================================================
+lib/generated_plugin_registrant.dart
+
+# ==============================================================================
+# IDEs and Code Editors
+# ==============================================================================
+# Visual Studio Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.metadata
+.classpath
+.project
+.settings/
+
+# ==============================================================================
+# Environment & Security Keys (Optional)
+# ==============================================================================
+.env
+.env.*

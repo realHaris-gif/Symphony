@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18870925630",
+    "project_id": "symphony-566dd",
+    "storage_bucket": "symphony-566dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18870925630:android:a5b4b3a3d8eb0732f8946f",
+        "android_client_info": {
+          "package_name": "com.example.symphony"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu1Ybp8PdaZbp0JzVZRqjZpgHBfaHG3-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
